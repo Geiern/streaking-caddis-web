@@ -197,3 +197,10 @@ footer .legal{max-width:none}
 .top nav a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:760px){.subbar .wrap{padding-top:8px}.subbar nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.subbar nav a{white-space:nowrap}.top nav{overflow-x:auto;flex-wrap:nowrap}}
 .top{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.top .brand{font-family:inherit}.top nav{font-family:inherit}
+/* toppmenyen følger selskapssidens stil */
+.top{background:#F2EEE6;border-bottom:1px solid #D9D2C4}
+.top .brand{display:inline-flex;align-items:center;gap:10px;font:400 19px/1 "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;letter-spacing:.02em;color:#1B2220}
+.top .brand svg{width:20px;height:28px;flex:none;color:#1B2220}
+.top nav a{color:#535C58;border-bottom:2px solid transparent;padding:0 2px}
+.top nav a:hover{color:#1B2220;border-bottom-color:#D9D2C4}
+.top nav a[aria-current]{color:#1B2220;font-weight:600;box-shadow:none;border-bottom-color:#2B5E57}
