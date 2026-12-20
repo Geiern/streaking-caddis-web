@@ -1,0 +1,7 @@
+{
+  "project": "Streaking Caddis AS website",
+  "description": "the public company website for Streaking Caddis AS, a small Norwegian limited company. It must look like a real, trustworthy business to customers and to Apple's developer enrollment review.",
+  "language": "Norwegian bokmål",
+  "design_profile": "docs/designprofil.md",
+  "drafts": ".gemini-drafts"
+}
